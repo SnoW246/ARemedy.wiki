@@ -1,3 +1,22 @@
-Welcome to the ARemedy wiki!
+Template documentation, which will be altered until deadline of the project.
 
-Documentation for the project goes here
+# ARemedy (what software & purpose)
+
+Sample topics:
+
+## Introduction
+## System Requirements
+## Technology Used and Why
+## Architecture of the Solution
+## Design Methodology
+## Features of the Implementation
+## Limitations
+## Known Bugs
+## Recommendations for Future Development
+## Conclusions
+
+CODE:
+INSTALLATION:
+USER GUIDE:
+
+
