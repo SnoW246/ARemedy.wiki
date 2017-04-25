@@ -6,7 +6,12 @@ Further Development:
  - Universal Windows Application (UWP)
  - iOS Application (ARemedy.ipa)
 
-The only requirements all of them would share is a camera hardware.
+The only requirements all of them would share are as follows:
+- Camera hardware
+- Accelerometer sensor
+- Gyroscope sensor 
+- GPS sensor
+
 They will all differ in a version of the platform that application will be developed at and a piece of hardware that runs that platform.
 
 However development will be mainly focused on initial platform build, meaning Android most likely 4.4.4 KitKat version. After application becomes fully functional and include all of the features necessary for the application to run and do as described, later development can and will be implemented (eg. Port application to other platforms using Xamarin)
