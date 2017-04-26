@@ -1,0 +1,1 @@
+Solution architecture is a practice of defining and describing an architecture of a system delivered in context of a specific solution and as such it may encompass description of an entire system or only its specific parts. ... A solution architecture (SA) is an architectural description of a specific solution.
