@@ -6,7 +6,7 @@ Welcome to the ARemedy wiki pages. The purpose of these pages is to create a des
 2. How the application will be implemented, concentrating on the technical aspects of the user interactions rather than what the system looks like. This part of the documentation will be mainly covered in the Readme file.
 
 ## Table of content of part 1:
-### 1. Introduction
+### [[1. Introduction|1. Introduction]]
 ### 2. System Requirements
 ### 3. Technology Used and Why
 ### 4. Architecture of the Solution
