@@ -11,6 +11,7 @@ The only requirements all of them would share are as follows:
 - Accelerometer sensor
 - Gyroscope sensor 
 - GPS sensor
+- Internet connection (cellular or over WiFi)
 
 They will all differ in a version of the platform that application will be developed at and a piece of hardware that runs that platform.
 
