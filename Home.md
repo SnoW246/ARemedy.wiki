@@ -11,7 +11,7 @@ Welcome to the ARemedy wiki pages. The purpose of these pages is to create a des
 ### 3. Technology Used and Why
 ### 4. Architecture of the Solution
 ### 5. Design Methodology
-### 6. Features of the Implementation
+### 6. Implementation
 ### 7. Limitations
 ### 8. Known Bugs
 ### 9. Recommendations for Future Development
