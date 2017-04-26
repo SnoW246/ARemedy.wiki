@@ -13,7 +13,7 @@ Welcome to the ARemedy wiki pages. The purpose of these pages is to create a des
 ### 5. Design Methodology
 ### 6. Implementation
 ### 7. Limitations
-### 8. Recommendations for Future Development
+### 8. Recommendations
 ### 9. Conclusions
 
 ## Table of content of part 2:
