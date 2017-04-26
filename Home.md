@@ -18,6 +18,6 @@ Welcome to the ARemedy wiki pages. The purpose of these pages is to create a des
 ### 10. Conclusions
 
 ## Table of content of part 2:
-### Code
-### Installation
-### User guide
+### 1. Code
+### 2. Installation
+### 3. User guide
